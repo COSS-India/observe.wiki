@@ -481,6 +481,42 @@ After successful setup:
 4. **Monitoring**: Set up monitoring for the platform itself
 5. **Backup Strategy**: Implement regular database backups
 
+## Team and Dashboard Provisioning By Super Admin
+
+### Team Creation
+Super Admins can create teams and map them to specific organizations. This allows for better organization and management of users within the system.
+
+- Navigate to the **Team Management** page.
+- Click on the **Create Team** button.
+- Fill in the team details (e.g., name, email) and submit the form.
+- The newly created team will be associated with the selected organization.
+
+### Folder and Dashboard Management
+Super Admins can provision dashboards for teams by creating folders, assigning teams to those folders, and adding specific dashboards to the folders.
+
+#### Creating Folders
+- Navigate to the **Folder Management** page.
+- Click on the **Create Folder** button.
+- Provide a title for the folder and submit the form.
+
+#### Assigning Teams to Folders
+- Select a folder from the **Folder Management** page.
+- Use the **Manage Teams** option to assign teams to the folder.
+- Choose the team and set the appropriate permissions (View, Edit, or Admin).
+
+#### Adding Dashboards to Folders
+- Select a folder from the **Folder Management** page.
+- Use the **Manage Dashboards** option to add dashboards to the folder.
+- Select dashboards from the list and assign them to the folder.
+
+### Key Features
+- **Team Mapping**: Teams are mapped to organizations for better hierarchy and management.
+- **Folder Permissions**: Teams can be assigned specific permissions (View, Edit, Admin) for folders.
+- **Dashboard Organization**: Dashboards can be grouped into folders for easy access and management.
+
+This functionality ensures that dashboards are securely and efficiently provisioned to the right teams, enabling seamless collaboration and access control.
+
+
 ---
 
 ## License
