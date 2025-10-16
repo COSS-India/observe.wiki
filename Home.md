@@ -1,8 +1,8 @@
-# Observe
+# Observe Portal
 
 ## Overview
 
-**Observe** A standalone observability interface that can be deployed by Organisations who already have metrics available and need multi-tenant visualization, and administrative control over dashboards and access. 
+A standalone observability interface that can be deployed by Organisations who already have metrics available and need multi-tenant visualization, and administrative control over dashboards and access. 
 
 ## What You'll Get
 
