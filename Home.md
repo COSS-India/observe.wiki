@@ -9,7 +9,7 @@ A standalone observability interface that can be deployed by Organisations who a
 - **Grafana Integration**: Centralized dashboard, folder, team, and user management
 - **Organization Management**: Multi-tenant support for different organizations
 - **Team Management**: Organize users into teams with specific access levels
-- **Secure Authentication**: Bhashini-integrated authentication with captcha and JWT tokens
+- **Secure Authentication**: Adopter-integrated authentication with captcha and JWT tokens
 - **Modern Interface**: Clean, responsive UI built with Next.js and Tailwind CSS
 
 ## Architecture
@@ -48,7 +48,7 @@ AI4Voice_Portal/
 ├── lib/                    # Frontend Utilities & API Clients
 ├── types/                  # TypeScript Type Definitions
 ├── backend/                # Backend Services
-│   └── Obs-Bhashini-Login/ # FastAPI Authentication Service
+│   └── app/                # FastAPI Authentication Service
 ├── package.json            # Frontend Dependencies
 ├── next.config.ts          # Next.js Configuration
 └── README.md               # This file
@@ -73,7 +73,7 @@ cd observe
 #### 2.1 Navigate to Backend Directory
 
 ```bash
-cd backend/Obs-Bhashini-Login
+cd backend/app
 ```
 
 #### 2.2 Create Python Virtual Environment
@@ -98,7 +98,7 @@ pip install -r requirements.txt
 
 #### 2.4 Configure Environment Variables
 
-Create a `.env` file in the `backend/Obs-Bhashini-Login` directory:
+Create a `.env` file in the `backend/app` directory:
 
 ```bash
 cp env.example .env
@@ -257,7 +257,7 @@ uvicorn app.main:app --host 0.0.0.0 --port 8000 --workers 4
 
 #### Option 3: Docker (Recommended)
 
-Create `Dockerfile` in `backend/Obs-Bhashini-Login`:
+Create `Dockerfile` in `backend/app`:
 
 ```dockerfile
 FROM python:3.9-slim
@@ -433,7 +433,7 @@ python init_db.py --reset
 
 ```bash
 # Update backend dependencies
-cd backend/Obs-Bhashini-Login
+cd backend/app
 pip install -r requirements.txt --upgrade
 
 # Update frontend dependencies
@@ -453,7 +453,7 @@ psql -U username -d observe_db < backup_20240101.sql
 
 ### Log Management
 
-Backend logs location: `backend/Obs-Bhashini-Login/logs/`
+Backend logs location: `backend/app/logs/`
 
 Monitor logs in production:
 ```bash
@@ -521,7 +521,3 @@ This functionality ensures that dashboards are securely and efficiently provisio
 ## License
 
 This project is part of the COSS AI4X initiative. Check the repository for license details.
-
----
-
-*Last Updated: Based on repository as of October 2025*
