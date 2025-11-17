@@ -520,4 +520,4 @@ This functionality ensures that dashboards are securely and efficiently provisio
 
 ## License
 
-This project is part of the COSS AI4X initiative. Check the repository for license details.
+This project is part of the COSS AI4I initiative. Check the repository for license details.
