@@ -470,6 +470,13 @@ tail -f logs/app.log
 
 ---
 
+## Video Tutorials
+
+A short video walkthrough of the Observe Building Blocks and its key functionalities are available here :
+
+[Observe Building Block v1.0](https://www.youtube.com/playlist?list=PLnvlKntxa4FpHX6yIqr4hpFm-wc5qHUPP)
+[ Observe Building block v1.1](https://youtu.be/sABEDKOrO-Q)
+
 ## Next Steps
 
 After successful setup:
