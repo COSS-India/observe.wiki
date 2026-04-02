@@ -1,4 +1,4 @@
-# Observe Portal
+# Observe Portal 
 
 ## Overview
 
@@ -170,7 +170,7 @@ Initializing Adopter Login API Database...
 Creating database tables...
 Database tables created successfully!
 Sample user created successfully!
-Email: test@example.in
+Email: test@karmayogi.in
 Password: test1234
 ==================================================
 Database initialization completed successfully!
